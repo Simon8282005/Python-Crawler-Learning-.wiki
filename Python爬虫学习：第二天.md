@@ -40,3 +40,33 @@ HTTP 协议对资源的操作:
 ### Put方法和Post方法差不多，只不过会将所以资源覆盖掉，而post只会覆盖掉一个指定的资源：
 ![Requests.put()](https://github.com/Simon8282005/Python-Crawler-Learning-/blob/master/Requests.put().png)
 
+# 通用代码框架
+`import requests`
+
+`def getHTMLtext(url):`
+
+    try:
+        r = requests.get(url, timeout = 30)
+        r.raise_for_status()  # 如果状态不是两百，引发HTTPError异常
+        r.encoding = 'utf-8'  # 也可以这样写: r.encoding = r.apparent_encoding
+        return r.text
+
+    except:
+
+        return '\n错误'
+
+`if __name__ == '__main__':`
+
+    url = 'http://www.baidu.com'
+
+    print(getHTMLtext(url))
+
+# Requests 库异常：
+
+- requests.ConnectionError: 网络连接异常
+- requests.HTTPError： HTTP错误异常
+- requests.URL.Required: URL缺失异常
+- requests.TooManyRedirects: 超过最大重定向数，产生异常
+- requests.ConnectTimeout: 连接服务器异常（包过回传内容）
+- requests.Timeout: 请求URL连接时异常（不包过回传内容，仅仅是连接网速等等问题连接不到服务器）
+
