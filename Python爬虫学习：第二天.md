@@ -23,5 +23,9 @@ HTTP 协议对资源的操作:
 - PATCH： 改变该资源的部分内容
 - DELETE： 删除对应URL的资源
 
+上图：
 
+![用户协议：](https://github.com/Simon8282005/Python-Crawler-Learning-/blob/master/1.png)
+
+# 理解 HTTP 协议
 
