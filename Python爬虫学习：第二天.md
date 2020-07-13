@@ -27,5 +27,16 @@ HTTP 协议对资源的操作:
 
 ![用户协议：](https://github.com/Simon8282005/Python-Crawler-Learning-/blob/master/1.png)
 
-# 理解 HTTP 协议
+# HTTP 协议与 Requests 库的一致性
+![](https://github.com/Simon8282005/Python-Crawler-Learning-/blob/master/2.png)
+
+### Head方法（获得文件头部信息，无法获得文件的内容，故比较省流量）：
+![Reaquests.head](https://github.com/Simon8282005/Python-Crawler-Learning-/blob/master/Requests.head().png)
+
+### Post方法（提交数据，默认储存到”form“中）：
+![Requests.post](https://github.com/Simon8282005/Python-Crawler-Learning-/blob/master/Requests.post().png)
+### 如果是单纯字符串的话，则会被储存在“data“中
+![Requests.post(char)](https://github.com/Simon8282005/Python-Crawler-Learning-/blob/master/Requests.post(%E5%AD%97%E7%AC%A6%E4%B8%B2).png)
+### Put方法和Post方法差不多，只不过会将所以资源覆盖掉，而post只会覆盖掉一个指定的资源：
+![Requests.put()](https://github.com/Simon8282005/Python-Crawler-Learning-/blob/master/Requests.put().png)
 
