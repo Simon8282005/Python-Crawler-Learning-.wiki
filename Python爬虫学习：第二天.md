@@ -41,26 +41,22 @@ HTTP 协议对资源的操作:
 ![Requests.put()](https://github.com/Simon8282005/Python-Crawler-Learning-/blob/master/Requests.put().png)
 
 # 通用代码框架
-`import requests`
+```
+import requests
 
-`def getHTMLtext(url):`
-
+def getHTMLtext(url):
     try:
         r = requests.get(url, timeout = 30)
         r.raise_for_status()  # 如果状态不是两百，引发HTTPError异常
         r.encoding = 'utf-8'  # 也可以这样写: r.encoding = r.apparent_encoding
         return r.text
-
     except:
-
         return '\n错误'
 
-`if __name__ == '__main__':`
-
+if __name__ == '__main__':
     url = 'http://www.baidu.com'
-
     print(getHTMLtext(url))
-
+```
 # Requests 库异常：
 
 - requests.ConnectionError: 网络连接异常
