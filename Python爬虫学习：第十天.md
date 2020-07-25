@@ -1,5 +1,5 @@
 # 第十天：
-### BeautifulSoup 库的使用
+### BeautifulSoup 库的使用：解析 requests 库返回的内容
 上代码！！！：
 ```
 import requests as re
