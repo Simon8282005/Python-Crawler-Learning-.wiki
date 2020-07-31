@@ -21,22 +21,25 @@ demo = r.text
 soup = bs(demo, "html.parser")
 ```
 还是一样的步骤，一样的代码 XD
+### `soup.<Tag>`
 ```
 print(soup.p)
 ```
-Output: `<p class="title"><b>The demo python introduces several python courses.</b></p>`
+**Output**: `<p class="title"><b>The demo python introduces several python courses.</b></p>`
 
 就是说，我们可以用 `soup.p` 来获得 html 代码中以 `<p> ... </p>` 标签包围的内容
+### `<Tag>.name`
 ```
 print(soup.p.name)
 ```
-Output: 'p'
+**Output**: `'p'`
 
 想要获得标签的名字的话的可以用 `soup.p.name` 来获得
+### `<Tag>.parent`
 ```
 print(soup.p.parent)
 ```
-Output: 
+**Output**: 
 ```
 <body>
 <p class="title"><b>The demo python introduces several python courses.</b></p>
@@ -45,23 +48,35 @@ Output:
 </body>
 ```
 这是获得 `<p>` 标签父母的内容的方法 XD
+### `soup.<Tag>.parent.name`
 ```
 print(soup.p.parent.name)
 ```
-Output: 'body'
+**Output**: `'body'`
 
-单单想要获得 `<p>` 标签父母的名字的话，可以用这个来获得
+单单想要获得 `<p>` 标签父母的内容的话，可以用这个来获得
+
+### `soup.<Tag>.string`
 ```
 print(soup.p.string)
 ```
-Output: 'The demo python introduces several python courses.'
+**Output**: `'The demo python introduces several python courses.'`
 
 获得 `<p>` 标签的内容可以用这个方法
+
+### `soup.<Tag>.parent.string`
 ```
 print(soup.p.parent.string)
 ```
-Output: Null
+**Output**: `Null`
 
 获得 `<p>` 标签父母内容的方法，但因为 `<p>` 标签父母是 `<body>` , 所以输出为空
+### `soup.<Tag>.attrs`
+```
+print(soup.p.attrs)
+```
+**Output**: `{'class': ['title']}`
 
-### 这课有点乱啊 XD
+这个就是获得 `soup.p` 里的参数
+
+## 这课有点乱啊 XD
