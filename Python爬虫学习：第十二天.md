@@ -24,13 +24,15 @@ soup = bs(demo, "html.parser")
 ```
 print(soup.p)
 ```
-Output: <p class="title"><b>The demo python introduces several python courses.</b></p>
-就是说，我们可以用 soup.p 来获得 html 代码中以 <p> ... </p> 标签包围的内容
+Output: `<p class="title"><b>The demo python introduces several python courses.</b></p>`
+
+就是说，我们可以用 `soup.p` 来获得 html 代码中以 `<p> ... </p>` 标签包围的内容
 ```
 print(soup.p.name)
 ```
 Output: 'p'
-想要获得标签的名字的话的可以用 soup.p.name 来获得
+
+想要获得标签的名字的话的可以用 `soup.p.name` 来获得
 ```
 print(soup.p.parent)
 ```
@@ -42,21 +44,24 @@ Output:
 <a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">Basic Python</a> and <a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">Advanced Python</a>.</p>
 </body>
 ```
-这是获得 <p> 标签父母的内容的方法 XD
+这是获得 `<p>` 标签父母的内容的方法 XD
 ```
 print(soup.p.parent.name)
 ```
 Output: 'body'
-单单想要获得 <p> 标签父母的名字的话，可以用这个来获得
+
+单单想要获得 `<p>` 标签父母的名字的话，可以用这个来获得
 ```
 print(soup.p.string)
 ```
 Output: 'The demo python introduces several python courses.'
-获得 <p> 标签的内容可以用这个方法
+
+获得 `<p>` 标签的内容可以用这个方法
 ```
 print(soup.p.parent.string)
 ```
 Output: Null
-获得 <p> 标签父母内容的方法，但因为 <p> 标签父母是 <body> , 所以输出为空
 
-这课有点乱啊 XD
+获得 `<p>` 标签父母内容的方法，但因为 `<p>` 标签父母是 `<body>` , 所以输出为空
+
+### 这课有点乱啊 XD
