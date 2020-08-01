@@ -35,6 +35,7 @@ print(soup.p.name)
 **Output**: `'p'`
 
 想要获得标签的名字的话的可以用 `soup.p.name` 来获得
+## 上行遍历
 ### `<Tag>.parent`
 ```
 print(soup.p.parent)
