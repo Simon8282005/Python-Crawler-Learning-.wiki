@@ -71,7 +71,7 @@ for child in soup.body.descendants:  遍历子孙节点
 
 `<p class="title"><b>The demo python introduces several python courses.</b></p>`
 
-## **上行遍历**
+## **平行遍历**
 
 ### .**next_sibling**
 - 说明：返回按照 HTML 文本顺序的下一个平行节点
