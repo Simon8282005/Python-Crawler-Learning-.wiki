@@ -36,7 +36,7 @@ print(soup.p.name)
 
 想要获得标签的名字的话的可以用 `soup.p.name` 来获得
 ## 上行遍历
-### `<Tag>.parent`
+### `<Tag>.parent` （也可以 `soup.a.parents` , 返回的是 `<a>` 标签所有的父标签或父节点）
 ```
 print(soup.p.parent)
 ```
@@ -49,7 +49,7 @@ print(soup.p.parent)
 </body>
 ```
 这是获得 `<p>` 标签父母的内容的方法 XD
-### `soup.<Tag>.parent.name`
+### `soup.<Tag>.parent.name` 
 ```
 print(soup.p.parent.name)
 ```
