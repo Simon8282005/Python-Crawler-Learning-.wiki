@@ -39,6 +39,7 @@ HTML 基本格式
 - .contents      子节点的列表，将`<tag>`所有的儿节点存入列表（比如`<head>.contents`就是`<head>`）
 - .children      子节点的送代类型，与.contents类似，用于循环遍历儿子节点(同上)
 - .descendants   子孙节点的送代类系，包含所以子孙节点，用于循环遍历（比如`<body>.descendants`就是`<p>, <b>, <a>`）
+后两个只能用在 for 循环中
 ```
 
 下行遍历的实现：
