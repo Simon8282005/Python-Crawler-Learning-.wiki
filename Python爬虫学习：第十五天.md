@@ -17,7 +17,7 @@
 - 标记的结构与信息一样具有重要价值
 - 标记后的信息更利于程序理解和运用
 
-# 重新人士 Hyper Text Markup Language(HTML)
+# 重新认识 Hyper Text Markup Language(HTML)
 中文叫做 “超文本标记语言”，其中所说的标记就是我们说的标记了 XD
 
 HTML 是 WWW(World Wide Web 万维网)主要的信息组织方式
