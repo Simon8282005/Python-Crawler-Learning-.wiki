@@ -130,3 +130,22 @@ soup.find_all(string = re.compile("python"))
 **Output:**
 
 `['This is a python demo page', 'The demo python introduces several python courses.']`
+
+-------------------------------------------------------------------------------------------
+
+12/8/2020
+# **kwargs
+
+![find_all 的额外方法](https://github.com/Simon8282005/Python-Crawler-Learning-/blob/master/Day%2036/Screenshot_2020-08-12_20-41-17.png)
+
+# 单元小结
+### 信息标记与提取方法
+- XML <> ... </>
+- JSON 有类型 key:value
+- YAML 无类型 key:value
+
+### 信息提取的一般方法
+<>.find_all(name, attrs, recursive, string, **kwargs)
+
+可以使用 `<tag>()` 来代替 `<tag>.find_all()`
+比如 `soup()` 来代替 `soup.find_all()`
