@@ -7,7 +7,7 @@
 
 我们只需要替换掉 keyword 就可以实现搜索了，let‘s go ！！！
 
-```
+```python
 import requests as re
 
 keyword='Python'
