@@ -13,29 +13,29 @@ find_all 返回的是一个列表类型
 
 # Name
 
-```
+```python
 soup.find_all("a")
 ```
 
 **Output**:
 
-`[<a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">Basic Python</a>, <a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">Advanced Python</a>]`
+>`[<a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">Basic Python</a>, <a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">Advanced Python</a>]`
 
-```
+```python
 soup.find_all(["a","b"])
 ```
 **Output**:
 
-`[<b>The demo python introduces several python courses.</b>, <a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">Basic Python</a>, <a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">Advanced Python</a>]`
+>`[<b>The demo python introduces several python courses.</b>, <a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">Basic Python</a>, <a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">Advanced Python</a>]`
 
-```
+```python
 for tag in soup.find_all(True):
 	print(tag.name)
 ```
 
 **Output**:
 
-`html
+>`html
 head
 title
 body
@@ -52,84 +52,84 @@ a`
 
 要使用正则表达式要先导入 re 库
 
-```
+```python
 import re
 soup.find_all(re.compile("b"))
 ```
 **Output**:
 
-`body b`
+>`body b`
 
 # Attrs
 
-```
+```python
 soup.find_all("p", "course")
 ```
 
 **Output:**
 
-`[<p class="course">Python is a wonderful general-purpose programming language. You can learn Python from novice to professional by tracking the following courses:
+>`[<p class="course">Python is a wonderful general-purpose programming language. You can learn Python from novice to professional by tracking the following courses:
 <a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">Basic Python</a> and <a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">Advanced Python</a>.</p>]`
 
-```
+```python
 soup.find_all(id="link1")
 ```
 
 **Output:**
 
-`[<a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">Basic Python</a>]`
+>`[<a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">Basic Python</a>]`
 
-```
+```python
 soup.find_all(id="link")
 ```
 
 **Output:**
 
-`[]`
+>`[]`
 
-```
+```python
 soup.find_all(id="link2")
 ```
 
 **Output:**
 
-`[<a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">Advanced Python</a>]`
+>`[<a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">Advanced Python</a>]`
 
 
-```
+```python
 soup.find_all(id = re.compile("link"))
 ```
 
 **Output:**
 
-`[<a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">Basic Python</a>, <a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">Advanced Python</a>]`
+>`[<a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">Basic Python</a>, <a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">Advanced Python</a>]`
 
 # Recursive
 
-```
+```python
 soup.find_all("a", recursive = False)
 ```
 
 **Output:**
 
-`[]`
+>`[]`
 
 # String
-```
+```python
 soup.find_all(string = "Basic Python")
 ```
 
 **Output:**
 
-`['Basic Python']`
+>`['Basic Python']`
 
-```
+```python
 soup.find_all(string = re.compile("python"))
 ```
 
 **Output:**
 
-`['This is a python demo page', 'The demo python introduces several python courses.']`
+>`['This is a python demo page', 'The demo python introduces several python courses.']`
 
 -------------------------------------------------------------------------------------------
 
