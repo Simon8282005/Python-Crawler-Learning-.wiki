@@ -19,4 +19,4 @@ try:
 except:
     print('Error')  # 输出 ‘Error’
 ```
-这里要注意，我第一次运行的时候是有错误的，后来将 uer-agent 改为 Mozilla/5.0 就正常输出了
+这里要注意，我第一次运行的时候是有错误的，后来将 user-agent 改为 Mozilla/5.0 就正常输出了
