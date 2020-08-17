@@ -1,7 +1,7 @@
 # 第一天：
 ### 废话不多说，上列子：
 
-```
+```python
 import requests as re
 
 # r 是response对象，包含从服务器获得的所有信息
@@ -37,7 +37,7 @@ print(r.text)  # 再次输出，看看结果
 - **kwargs = 12个控制访问的参数
 
 - r 是response对象，包含从服务器获得的所有信息
-```
+```python
 r = re.get('https://www.google.com')
 print(r.status_code)  # 200, 如果不是200则代表访问失败
 print(r.headers)  # 获取‘头部’信息
