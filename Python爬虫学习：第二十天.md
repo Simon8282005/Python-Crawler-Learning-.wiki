@@ -3,7 +3,7 @@
 # 豆瓣电影排名
 
 顺着昨天的‘中国最好大学排名’的列子，我改了改代码，变成了‘电影排名去了’ XD
-```
+```python3
 import requests
 from bs4 import BeautifulSoup
 import bs4
@@ -42,7 +42,7 @@ main()
 ```
 
 **Output:**
-```
+```bash
 名次 电影名
 0.   肖申克的救赎        / The Shawshank Redemption
 1.    霸王别姬           / 再见，我的妾  /  Farewell My Concubine
