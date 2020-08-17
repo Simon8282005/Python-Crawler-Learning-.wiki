@@ -12,7 +12,7 @@
 - NavigableString : 标签内非属性字符， `<> ... </>`中的字符串，格式：`<tag>.string`
 - Comment： 标签内字符串的注解部分，一种特殊情况的Comment类型
 
-```
+```python
 from bs4 import BeautifulSoup as bs
 import requests as re
 
@@ -22,26 +22,28 @@ soup = bs(demo, "html.parser")
 ```
 还是一样的步骤，一样的代码 XD
 ### `soup.<Tag>`
-```
+```python
 print(soup.p)
 ```
-**Output**: `<p class="title"><b>The demo python introduces several python courses.</b></p>`
+**Output**: 
+>`<p class="title"><b>The demo python introduces several python courses.</b></p>`
 
 就是说，我们可以用 `soup.p` 来获得 html 代码中以 `<p> ... </p>` 标签包围的内容
 ### `<Tag>.name`
-```
+```python
 print(soup.p.name)
 ```
-**Output**: `'p'`
+**Output**: 
+>`'p'`
 
 想要获得标签的名字的话的可以用 `soup.p.name` 来获得
 ## 上行遍历
 ### `<Tag>.parent` （也可以 `soup.a.parents` , 返回的是 `<a>` 标签所有的父标签或父节点）
-```
+```python
 print(soup.p.parent)
 ```
 **Output**: 
-```
+```html
 <body>
 <p class="title"><b>The demo python introduces several python courses.</b></p>
 <p class="course">Python is a wonderful general-purpose programming language. You can learn Python from novice to professional by tracking the following courses:
@@ -50,33 +52,37 @@ print(soup.p.parent)
 ```
 这是获得 `<p>` 标签父母的内容的方法 XD
 ### `soup.<Tag>.parent.name` 
-```
+```python
 print(soup.p.parent.name)
 ```
-**Output**: `'body'`
+**Output**: 
+>`'body'`
 
 单单想要获得 `<p>` 标签父母的内容的话，可以用这个来获得
 
 ### `soup.<Tag>.string`
-```
+```python
 print(soup.p.string)
 ```
-**Output**: `'The demo python introduces several python courses.'`
+**Output**: 
+>`'The demo python introduces several python courses.'`
 
 获得 `<p>` 标签的内容可以用这个方法
 
 ### `soup.<Tag>.parent.string`
-```
+```python
 print(soup.p.parent.string)
 ```
-**Output**: `Null`
+**Output**: 
+>`Null`
 
 获得 `<p>` 标签父母内容的方法，但因为 `<p>` 标签父母是 `<body>` , 所以输出为空
 ### `soup.<Tag>.attrs`
-```
+```python
 print(soup.p.attrs)
 ```
-**Output**: `{'class': ['title']}`
+**Output**: 
+>`{'class': ['title']}`
 
 这个就是获得 `soup.p` 里的参数
 
