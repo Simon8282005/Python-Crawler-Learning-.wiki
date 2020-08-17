@@ -3,7 +3,7 @@
 HTML 都是由一对对标签组成的，标签就是`<html></html>`, 而一堆标签组成的叫做标签树
 
 标签树：
-```
+```html
 <html>
     <body>
         <p class”title”> ... </p>
