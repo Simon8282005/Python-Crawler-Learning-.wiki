@@ -26,14 +26,14 @@
 
 # “中国大学排名定向爬虫教学” 实列编写
 先 import 需要的库 XD
-```
+```python3
 import requests
 from bs4 import BeautifulSoup
 import bs4
 ```
 
 将基本的代码框架写出来
-```
+```python3
 def getHTMLText(url):
     return ' '
 
@@ -45,7 +45,7 @@ def printUnivList(ulist, num):
 ```
 
 接着完善 getHTMLText 函数
-```
+```python3
 # 获得最好大学网的 HTML 源代码
 def getHTMLText(url):
     try:
@@ -58,7 +58,7 @@ def getHTMLText(url):
 ```
 
 fillUnivList 函数
-```
+```python
 # 将获得的源代码储存进一个名为 ulist列表里
 def fillUnivList(ulist, html):
     soup = BeautifulSoup(html, 'html.parser')
@@ -69,7 +69,7 @@ def fillUnivList(ulist, html):
 ```
 
 printUnivList 函数
-```
+```python
 # 将 ulist 的内容打印出来，这里的 num 是要打印列表里多少个元素
 def printUnivList(ulist, num):
     print('{:^10}\t{:^6}\t{:^10}'.format('排名', '学校名称', '总分'))
@@ -79,7 +79,7 @@ def printUnivList(ulist, num):
 ```
 
 接着是 main 函数
-```
+```python
 def main():
     uinfo = []
     url = 'http://www.zuihaodaxue.cn/zuihaodaxuepaiming2019.html'
