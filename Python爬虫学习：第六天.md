@@ -2,7 +2,7 @@
 ### 实列1：京东商品页面的爬取
 学了这么多，总该要实践一下吧！
 代码：
-```
+```python
 import requests as re  # 加载 requests 库
 url = 'https://item.jd.com/2967929.html'  # 创建网站地址
 
