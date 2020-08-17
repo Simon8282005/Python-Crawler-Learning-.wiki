@@ -3,7 +3,7 @@
 
 # 三种信息标记语言的比较
 ## XML 实列
-```
+```xml
 <person>
     <firestName>Tian</firstName>
     <firstName>Song</lastName>
@@ -17,7 +17,7 @@
 ```
 
 ## JSON 实列
-```
+```json
 {
     "firstName" : "Tian"
     "lastName"  : "Song"
@@ -31,7 +31,7 @@
 ```
 
 ## YAML 实列
-```
+```yaml
 firstName ： Tian
 lastName  ： Song
 address   ： 
@@ -91,12 +91,12 @@ prof    :
 
 2）解析 `<a>` 标签格式，提取href后的链接内容   
 
-```
+```python
 for link in soup.find_all('a'):
 	print(link.get("href"))
 ```
 **Output:**
 
-http://www.icourse163.org/course/BIT-268001
-
-http://www.icourse163.org/course/BIT-1001870001
+>http://www.icourse163.org/course/BIT-268001
+>
+>http://www.icourse163.org/course/BIT-1001870001
