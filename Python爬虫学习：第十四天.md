@@ -5,7 +5,7 @@
 这里说的友善不仅仅是让人更容易读，也指让程序更容易分析和解析。（这是本章节的主要目的 XD）
 
 我们再拿 demo 页面来开刀
-```
+```python
 import requests as re
 from bs4 import BeautifulSoup as bs
 
@@ -16,21 +16,21 @@ soup = bs(demo, "html.parser")
 
 # Prettify()
 调用 prettify() 函数
-```
+```python
 >>> soup.prettify()
 ```
 **Output:** 
 ```
-'<html>\n <head>\n  <title>\n   This is a python demo page\n  </title>\n </head>\n <body>\n  <p class="title">\n   <b>\n    The demo python introduces several python courses.\n   </b>\n  </p>\n  <p class="course">\n   Python is a wonderful general-purpose programming language. You can learn Python from novice to professional by tracking the following courses:\n   <a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">\n    Basic Python\n   </a>\n   and\n   <a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">\n    Advanced Python\n   </a>\n   .\n  </p>\n </body>\n</html>'
+>'<html>\n <head>\n  <title>\n   This is a python demo page\n  </title>\n </head>\n <body>\n  <p class="title">\n   <b>\n    The demo python introduces several python courses.\n   </b>\n  </p>\n  <p class="course">\n   Python is a wonderful general-purpose programming language. You can learn Python from novice to professional by tracking the following courses:\n   <a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">\n    Basic Python\n   </a>\n   and\n   <a class="py2" href="http://www.icourse163.org/course/BIT-1001870001" id="link2">\n    Advanced Python\n   </a>\n   .\n  </p>\n </body>\n</html>'
 ```
 
 这里我们可以看到 prettify() 函数在每个标签的后面加上了一个反斜杠n (\n), 我们接着使用 print() 函数将 prettify() 函数打印出来，看看结果会怎么样吧
 
-```
+```python
 >>> print(soup.prettify())
 ```
 **Output:**
-```
+```html
 <html>
  <head>
   <title>
@@ -60,11 +60,11 @@ soup = bs(demo, "html.parser")
 是不是容易看多了？ 起码我这个只有一点点 HTML 基础的人能看的懂了 XD
 
 prettify() 函数除了可以对全部的标签添加换行符，也能对单一的标签进行处理：
-```
+```python
 >>> print(soup.a.prettify())
 ```
 **Output:**
-```
+```html
 <a class="py1" href="http://www.icourse163.org/course/BIT-268001" id="link1">
  Basic Python
 </a>
@@ -79,7 +79,7 @@ prettify() 函数除了可以对全部的标签添加换行符，也能对单一
 BeautifulSoup 是一个用来解析和遍历 HTML 代码的库
 
 ## 使用 BeaurifulSoup
-```
+```python
 from bs4 import BeautifulSoup
 soup = ("<h1>HelloWorld</h1>", "html.parser")
 ```
