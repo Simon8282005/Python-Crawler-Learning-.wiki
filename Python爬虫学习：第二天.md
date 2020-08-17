@@ -41,7 +41,7 @@ HTTP 协议对资源的操作:
 ![Requests.put()](https://github.com/Simon8282005/Python-Crawler-Learning-/blob/master/Requests.put().png)
 
 # 通用代码框架
-```
+```python
 import requests
 
 def getHTMLtext(url):
