@@ -14,7 +14,7 @@ http://www.nationalgeographic.com.cn/photography/photo_of_the_day/3921.html
 http://image.nationalgeographic.com.cn/2017/0211/20170211061910157.jpg
 
 代码：
-```
+```python
 import requests as re
 import os
 
@@ -44,7 +44,7 @@ except:
 顺着上面的代码，我也开发了一个下载网上图片的小工具。虽然挺简单的，但重点是我乐在其中 XD
 
 ### 图片爬取工具代码：
-```
+```python
 import requests as re
 import os
 
