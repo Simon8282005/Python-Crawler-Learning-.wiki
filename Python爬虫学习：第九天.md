@@ -3,7 +3,7 @@
 - 嘿嘿嘿，意思就是说可以从你的IP地址知道你是在哪里连上网络的，像不像黑客啊？哈哈哈 让我们开始搞吧！
 
 代码:
-```
+```python
 import requests as re
 
 url = "http://m.ip138.com/ip.asp?ip="
