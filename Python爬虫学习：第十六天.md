@@ -16,7 +16,7 @@
 
  `“name”:["麻省理工","哈佛"]`
 
- ```
+ ```json
 键值对嵌套用{,}
 
  “name”:{
@@ -25,7 +25,7 @@
         }
  ```
  ### JSON 小结
- ```
+ ```json
  "name":"value"
 
  "name":["value","value"]
@@ -48,7 +48,7 @@
 
  我们可以看到无论是建还是值，都没有双引号，只有字符串
 
-```
+```yaml
 name:
     newName:麻省理工
     oldName:哈佛
@@ -56,7 +56,7 @@ name:
 
 YAML 运用缩进来表达所属关系，和 python 很像哦 XD
 
-```
+```yaml
 name：
 - 麻省理工
 - 哈佛
@@ -71,7 +71,7 @@ text: |     # 学校介绍
 ```
 YAML 用 |(一条直线)来表达整块数据
 ### YAML 小结：
-```
+```yaml
 key:value
 
 key: #Comment
