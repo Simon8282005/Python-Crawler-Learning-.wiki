@@ -49,3 +49,5 @@
 ### [第二十三天：正则表达式列子](https://github.com/Simon8282005/Python-Crawler-Learning-/wiki/Python%E7%88%AC%E8%99%AB%E5%AD%A6%E4%B9%A0%EF%BC%9A%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%B8%89%E5%A4%A9)
 
 ### [第二十四天：经典正则表达式](https://github.com/Simon8282005/Python-Crawler-Learning-/wiki/Python%E7%88%AC%E8%99%AB%E5%AD%A6%E4%B9%A0%EF%BC%9A%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%A4%A9)
+
+### [第二十五天：Re 库](https://github.com/Simon8282005/Python-Crawler-Learning-/wiki/Python%E7%88%AC%E8%99%AB%E5%AD%A6%E4%B9%A0%EF%BC%9A%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%94%E5%A4%A9)
